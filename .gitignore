@@ -1,0 +1,5 @@
+stem_separator/separated_stems
+stem_separator/stems
+music_downloader/downloads
+/.venv
+/mise.toml
